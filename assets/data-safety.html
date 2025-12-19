@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Match Me Naughty — Data Safety Summary</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html">Match Me Naughty</a>
+      <nav class="nav">
+        <a href="privacy.html">Privacy</a>
+        <a href="delete-account.html">Delete Account</a>
+        <a href="terms.html">Terms</a>
+        <a href="data-safety.html">Data Safety</a>
+        <a href="support.html">Support</a>
+      </nav>
+      <button class="theme-btn" id="themeBtn" type="button">Theme</button>
+    </div>
+  </header>
+
+  <main class="container doc">
+    <h1>Data Safety Summary</h1>
+    <p class="muted">Plain-English overview aligned with Play Console disclosures.</p>
+
+    <h2>Data we collect (typical)</h2>
+    <ul>
+      <li><strong>Identifiers:</strong> Firebase UID and sign-in provider (if you sign in).</li>
+      <li><strong>Purchases:</strong> product/SKU ID and purchase token/receipt data for verification.</li>
+      <li><strong>App activity:</strong> gameplay events (sessions/rounds/cards/skips) for analytics.</li>
+      <li><strong>Diagnostics:</strong> app version/OS version for reliability.</li>
+    </ul>
+
+    <h2>How we use it</h2>
+    <ul>
+      <li>Account access and entitlement delivery (owned packs).</li>
+      <li>Fraud prevention and purchase verification.</li>
+      <li>Analytics and product improvement.</li>
+    </ul>
+
+    <h2>Security</h2>
+    <ul>
+      <li>Data is encrypted in transit using standard network security.</li>
+      <li>We limit access and use reasonable safeguards.</li>
+    </ul>
+
+    <h2>Deletion</h2>
+    <p>Users can request account deletion here: <a href="delete-account.html">Account & Data Deletion</a>.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span class="muted">© <span id="year"></span> Match Me Naughty</span>
+      <span class="muted">Last updated: <span id="lastUpdated"></span></span>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
